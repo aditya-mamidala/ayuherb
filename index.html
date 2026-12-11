@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AyuHerb — a digital library preserving Indian medicinal plant knowledge with responsible, evidence-aware exploration.">
+<meta name="theme-color" content="#102d25">
+<title>AyuHerb — Ancient roots. Thoughtful discovery.</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scroll-progress" id="progress"></div>
+<header class="header"><a class="brand" href="#home"><img src="assets/logo.svg"><span>ayu<span>herb</span></span></a>
+<button class="hamb" id="hamb" aria-label="Open navigation">☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#library">Plant library</a><a href="#discover">Discover</a><a href="#about">About</a></nav>
+<a class="nav-btn" href="#library">Explore knowledge <b>↗</b></a></header>
+<main>
+<section class="hero" id="home"><div class="grain"></div><div class="hero-glow"></div>
+<div class="hero-copy reveal"><div class="eyebrow"><i></i> INDIAN KNOWLEDGE SYSTEMS · DIGITAL PRESERVATION</div>
+<h1>Ancient roots.<br><em>Thoughtful</em> discovery.</h1>
+<p>A living digital library of Indian medicinal plants and traditional knowledge — connected with modern research awareness and safety-first learning.</p>
+<div class="hero-actions"><a class="button primary" href="#library">Explore the library <span>↗</span></a><a class="button ghost" href="#about">Our approach <span>→</span></a></div>
+<div class="trust"><div class="trust-icon">✳</div><div><strong>Knowledge, not prescriptions</strong><small>Traditional context · Evidence awareness · Safety first</small></div></div></div>
+<div class="hero-visual reveal"><div class="visual-orbit orbit1"></div><div class="visual-orbit orbit2"></div><div class="image-halo"></div><img class="hero-img" src="assets/hero-herbs.svg" alt="Botanical illustration of medicinal plants">
+<div class="float-card fc1"><span>✿</span><div><b>Plant knowledge</b><small>Explore curated profiles</small></div></div><div class="float-card fc2"><span>✓</span><div><b>Safety-led learning</b><small>Context before claims</small></div></div><div class="vertical-note">ROOTED IN HERITAGE · BUILT FOR TOMORROW</div></div>
+<div class="hero-foot"><span>01 / PRESERVE</span><span class="line"></span><span>02 / EXPLORE</span><span class="line"></span><span>03 / LEARN RESPONSIBLY</span></div></section>
+<section class="ticker"><div>✳ TRADITIONAL KNOWLEDGE <b>✦</b> DIGITAL PRESERVATION <b>✦</b> RESPONSIBLE DISCOVERY <b>✦</b> SUSTAINABLE FUTURE <b>✦</b> TRADITIONAL KNOWLEDGE <b>✦</b> DIGITAL PRESERVATION <b>✦</b></div></section>
+<section class="section" id="library"><div class="section-top reveal"><div><label>THE PLANT COLLECTION</label><h2>Meet the knowledge<br>growing around us.</h2></div><p>Explore documented traditional uses, plant identity and important safety context. Search the collection to get started.</p></div>
+<div class="search-row reveal"><div class="search"><span>⌕</span><input id="search" placeholder="Search plants, names or keywords..." aria-label="Search plants"></div><div class="filters" id="filters"><button class="filter active" data-filter="all">All plants</button><button class="filter" data-filter="leaf">Leaves</button><button class="filter" data-filter="root">Roots</button><button class="filter" data-filter="fruit">Fruits</button></div></div>
+<div class="plant-grid" id="plantGrid"></div><div class="empty" id="empty" hidden>No plants match your search. Try another keyword.</div></section>
+<section class="dark-band" id="discover"><div class="band-art"><div class="band-circle"></div><img src="assets/tulsi.svg" alt="Tulsi botanical illustration"><span>IKS × CSE</span></div><div class="band-copy reveal"><label>TRADITION MEETS TECHNOLOGY</label><h2>Preserve wisdom.<br><em>Question with care.</em></h2><p>AyuHerb brings traditional plant knowledge into a searchable digital format. Each entry distinguishes traditional context from established scientific evidence and highlights why professional guidance matters.</p><a class="button light" href="#about">Discover our principles <span>→</span></a></div></section>
+<section class="section assistant-section"><div class="section-top reveal"><div><label>KNOWLEDGE EXPLORER</label><h2>Ask. Explore.<br>Learn responsibly.</h2></div><p>Look up a plant or a health topic in the starter knowledge collection. This tool is educational and does not diagnose or suggest treatment.</p></div>
+<div class="explorer reveal"><div class="explorer-head"><div class="bot-avatar">✳</div><div><b>AyuHerb Guide</b><small><i></i> Local knowledge library</small></div><span>EDUCATIONAL SEARCH</span></div><div class="explorer-body"><div class="welcome">Namaste! Search a plant name or a topic such as “tulsi”, “turmeric” or “digestion”. I’ll show relevant library information and safety notes.</div><div id="answer" aria-live="polite"></div></div><form id="askForm"><input id="question" placeholder="Ask about a plant or traditional knowledge..." required><button>Search <b>↑</b></button></form><div class="quick"><button data-q="Tell me about Tulsi">Tulsi</button><button data-q="What is turmeric?">Turmeric</button><button data-q="Amla plant">Amla</button><button data-q="Neem traditional knowledge">Neem</button></div></div>
+</section>
+<section class="principles" id="about"><div class="section"><div class="section-top reveal"><div><label>OUR PRINCIPLES</label><h2>Knowledge with<br>responsibility.</h2></div><p>Traditional knowledge is valuable cultural heritage. It should be documented respectfully, evaluated carefully and never presented as a substitute for medical care.</p></div><div class="principle-grid"><article class="principle reveal"><span>01</span><h3>Preserve</h3><p>Digitally document plant names, heritage and traditional knowledge for learning and future research.</p></article><article class="principle reveal"><span>02</span><h3>Understand</h3><p>Separate traditional use from scientific evidence. Avoid presenting unverified claims as proven facts.</p></article><article class="principle reveal"><span>03</span><h3>Protect</h3><p>Never self-diagnose or prepare remedies for serious symptoms. Consult a qualified healthcare professional.</p></article></div></div></section>
+</main>
+<footer><div class="footer-main"><div><a class="brand brand-foot" href="#home"><img src="assets/logo.svg"><span>ayu<span>herb</span></span></a><p>Preserving traditional knowledge.<br>Connecting it with thoughtful technology.</p></div><div><label>EXPLORE</label><a href="#library">Plant library</a><a href="#discover">Knowledge explorer</a><a href="#about">Our principles</a></div><div><label>IMPORTANT SAFETY NOTE</label><p>AyuHerb is an educational project, not a medical service. It does not diagnose, prescribe medicines or provide individualized treatment. For symptoms, consult a qualified healthcare professional.</p></div></div><div class="footer-bottom"><span>© 2026 AyuHerb · Indian knowledge, responsibly explored.</span><span>Crafted with care by <b>Aditya</b></span></div></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Close">×</button><div id="modalContent"></div></article></div>
+<script src="script.js"></script>
+</body></html>
